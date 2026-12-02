@@ -1,0 +1,9 @@
+{
+  "version": "1.4.11",
+  "notes": "Current public build",
+  "published_at": "2026-12-02",
+  "assets": {
+    "msix": "https://github.com/krypdoh/TCKR.PRO/releases/download/v1.4.11/TCKR-1.4.11.msixbundle",
+    "exe": "https://github.com/krypdoh/TCKR.PRO/releases/download/v1.4.11/TCKR-1.4.11-setup.exe"
+  }
+}
