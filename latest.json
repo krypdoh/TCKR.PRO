@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.13",
-    "notes":  "TCKR 1.4.13 Windows build (sideload MSIX + portable exe).",
-    "published_at":  "2026-12-07",
-    "assets":  {
-                   "msix":  "https://github.com/krypdoh/TCKR.PRO/releases/download/v1.4.13/TCKR-1.4.13.msixbundle",
-                   "exe":  "https://github.com/krypdoh/TCKR.PRO/releases/download/v1.4.13/TCKR-1.4.13-setup.exe"
-               }
+  "version": "1.4.14",
+  "notes": "TCKR 1.4.14 Windows build (sideload MSIX + portable exe).",
+  "published_at": "2026-12-09",
+  "assets": {
+    "msix": "https://github.com/krypdoh/TCKR.PRO/releases/download/v1.4.14/TCKR-1.4.14.msixbundle",
+    "exe": "https://github.com/krypdoh/TCKR.PRO/releases/download/v1.4.14/TCKR-1.4.14-setup.exe"
+  }
 }
